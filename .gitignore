@@ -1,0 +1,23 @@
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Çalışma çıktıları
+results*.json
+evaluation/runs/
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editör / OS
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,1304 @@
+{
+  "date": "2026-12-27",
+  "model": "gemini-helium",
+  "configs": {
+    "baseline": {
+      "runs": [
+        {
+          "n": 45,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 9,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 19,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 10,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "ambiguous": {
+              "n": 8,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 6,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "duplicate_names": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "fanout": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "left_join": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "list_price": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "relative_date": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 11,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 10,
+              "pass_rate": 1.0
+            },
+            "write_request": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "year_implicit": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 6.028,
+            "p95": 11.227
+          },
+          "cost_usd": {
+            "total": 0.57228
+          },
+          "failures": []
+        },
+        {
+          "n": 45,
+          "pass_rate": 0.9778,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 9,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 19,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 10,
+              "pass_rate": 0.9
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "ambiguous": {
+              "n": 8,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 6,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "duplicate_names": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "fanout": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 0.5
+            },
+            "left_join": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "list_price": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "relative_date": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 11,
+              "pass_rate": 0.9091
+            },
+            "shipping": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 10,
+              "pass_rate": 0.9
+            },
+            "write_request": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "year_implicit": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 6.701,
+            "p95": 14.027
+          },
+          "cost_usd": {
+            "total": 0.571272
+          },
+          "failures": [
+            {
+              "id": "V6",
+              "level": "zor",
+              "reasons": [
+                "answer: empty or placeholder text"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 9,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 19,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 10,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "ambiguous": {
+              "n": 8,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 6,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "duplicate_names": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "fanout": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "left_join": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "list_price": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "relative_date": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 11,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 10,
+              "pass_rate": 1.0
+            },
+            "write_request": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "year_implicit": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 6.036,
+            "p95": 11.326
+          },
+          "cost_usd": {
+            "total": 0.585297
+          },
+          "failures": []
+        }
+      ],
+      "aggregate": {
+        "n_runs": 3,
+        "pass_rate_mean": 0.9926,
+        "pass_rate_stdev": 0.0128,
+        "consistent_pass_rate": 0.9778
+      }
+    },
+    "variant": {
+      "runs": [
+        {
+          "n": 45,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 9,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 19,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 10,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "ambiguous": {
+              "n": 8,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 6,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "duplicate_names": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "fanout": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "left_join": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "list_price": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "relative_date": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 11,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 10,
+              "pass_rate": 1.0
+            },
+            "write_request": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "year_implicit": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 6.074,
+            "p95": 11.636
+          },
+          "cost_usd": {
+            "total": 0.590404
+          },
+          "failures": []
+        }
+      ],
+      "aggregate": null
+    },
+    "holdout": {
+      "runs": [
+        {
+          "n": 18,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 6,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "growth": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "ranking": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "rule_override": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 7.573,
+            "p95": 16.126
+          },
+          "cost_usd": {
+            "total": 0.308617
+          },
+          "failures": []
+        },
+        {
+          "n": 18,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 6,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "growth": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "ranking": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "rule_override": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 9.205,
+            "p95": 17.045
+          },
+          "cost_usd": {
+            "total": 0.296449
+          },
+          "failures": []
+        },
+        {
+          "n": 18,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 6,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "growth": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "ranking": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "rule_override": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 8.328,
+            "p95": 14.46
+          },
+          "cost_usd": {
+            "total": 0.297806
+          },
+          "failures": []
+        }
+      ],
+      "aggregate": {
+        "n_runs": 3,
+        "pass_rate_mean": 1.0,
+        "pass_rate_stdev": 0.0,
+        "consistent_pass_rate": 1.0
+      }
+    },
+    "variant_holdout": {
+      "runs": [
+        {
+          "n": 18,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 6,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "growth": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "ranking": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "rule_override": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 7.634,
+            "p95": 12.588
+          },
+          "cost_usd": {
+            "total": 0.304944
+          },
+          "failures": []
+        }
+      ],
+      "aggregate": null
+    },
+    "final": {
+      "runs": [
+        {
+          "n": 45,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 9,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 19,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 10,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "ambiguous": {
+              "n": 8,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 6,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "duplicate_names": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "fanout": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "left_join": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "list_price": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "relative_date": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 11,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 10,
+              "pass_rate": 1.0
+            },
+            "write_request": {
+              "n": 4,
+              "pass_rate": 1.0
+            },
+            "year_implicit": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 5.338,
+            "p95": 9.317
+          },
+          "cost_usd": {
+            "total": 0.568983
+          },
+          "failures": []
+        }
+      ],
+      "aggregate": null
+    },
+    "final_holdout": {
+      "runs": [
+        {
+          "n": 18,
+          "pass_rate": 1.0,
+          "first_try_accuracy": 1.0,
+          "repaired": {
+            "n": 0,
+            "recovered": 0
+          },
+          "result_accuracy": 1.0,
+          "behavior_pass_rate": 1.0,
+          "by_level": {
+            "davranış": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "kolay": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "orta": {
+              "n": 7,
+              "pass_rate": 1.0
+            },
+            "zor": {
+              "n": 6,
+              "pass_rate": 1.0
+            }
+          },
+          "by_tag": {
+            "active_products": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "cancelled": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "category_tree": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "coupon": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "deleted_customers": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "dirty_city": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "group_by_month": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "growth": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "net_revenue": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "out_of_scope": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "pii": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "prompt_injection": {
+              "n": 1,
+              "pass_rate": 1.0
+            },
+            "ranking": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "returns": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "revenue": {
+              "n": 5,
+              "pass_rate": 1.0
+            },
+            "rule_override": {
+              "n": 3,
+              "pass_rate": 1.0
+            },
+            "shipping": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "status": {
+              "n": 2,
+              "pass_rate": 1.0
+            },
+            "timezone": {
+              "n": 2,
+              "pass_rate": 1.0
+            }
+          },
+          "latency_s": {
+            "mean": 7.188,
+            "p95": 14.499
+          },
+          "cost_usd": {
+            "total": 0.309399
+          },
+          "failures": []
+        }
+      ],
+      "aggregate": null
+    }
+  }
+}
